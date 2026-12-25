@@ -1,4 +1,3 @@
-
 // Variables
 let name = "Shaheen";
 let age = 22;
